@@ -54,7 +54,7 @@ TIM texture image, opens in viewer.
 PSX EXE file, loaded using BIOS functions. Not compatible with more than 30 files in directory. FFFFFF13 loads stack location and stack size from file, FFFFFF14 loads only stack location, and all other types are used as the stack location.
 
 ### STR (FFFFFF0A, FFFFFF0B, FFFFFF0C)
-Video converted to STR with Movie Converter or [psxavenc](https://github.com/WonderfulToolchain/psxavenc). FFFFFF0A is automatic speed, FFFFFF0B is 1X speed, and FFFFFF0C is 2X speed.
+Video converted to STR with Movie Converter or [psxavenc](https://github.com/John-Spier/psxavenc-adp). FFFFFF0A is automatic speed, FFFFFF0B is 1X speed, and FFFFFF0C is 2X speed.
 
 ### VAB (FFFFFF0F)
 VAB files for SEQs. Cannot be played directly. Can be created with various tools or extracted from PSF files or games.
@@ -64,6 +64,12 @@ SEQ music sequences, will need VAB (file index filetype - 01020000) to play, opt
 
 ### SYSTEM.CNF (FFFFFF16)
 Game disc boot file, sets various systems settings and loads the EXE listed in the file.
+
+### VAGI (FFFFFF27)
+Streaming SPU audio, converted by [psxavenc](https://github.com/John-Spier/psxavenc-adp).
+
+### SRT (FFFFFF28)
+SubRip subtitle file. When loaded into memory before an STR file, it will play the STR file with subtitles. Supports ASCII and Shift-JIS.
 
 ### TXT (FFFFFFFF)
 Automatically selects a TXT menu file format.
@@ -75,7 +81,7 @@ Sector aligned file archive. Can be created with [PSFParamFinder](https://github
 A menu of all audio tracks on the CD.
 
 ### CDXA Menu (FFFFFFF9, FFFFFFF8, FFFFFFF7)
-A menu of all tracks in a CDXA file, which can be created with Movie Converter or [psxavenc](https://github.com/WonderfulToolchain/psxavenc). FFFFFFF9 is automatic speed, FFFFFFF8 is 2X speed, and FFFFFFF7 is 1X speed.
+A menu of all tracks in a CDXA file, which can be created with Movie Converter or [psxavenc](https://github.com/John-Spier/psxavenc-adp). FFFFFFF9 is automatic speed, FFFFFFF8 is 2X speed, and FFFFFFF7 is 1X speed.
 
 ### Loser's PROGRAMS.TXT (FFFFFFF6)
 A menu of executable files on disc, compatible with Loser's Boot Menu. Can be automatically generated with [ProgramsTxtMaker](https://github.com/John-Spier/ProgramsTxtMaker).
